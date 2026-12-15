@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "metricDate": "2026-12-14",
+  "metricDate": "2026-12-15",
   "retrievals": [
     {
-      "runId": "49369088125-1",
+      "runId": "49669371633-1",
       "runStatus": "partial",
-      "retrievedAt": "2026-12-14T19:10:10.319Z",
+      "retrievedAt": "2026-12-15T23:01:30.542Z",
       "sourceStatuses": [
         {
           "source": "github_public_content",
@@ -81,17 +81,17 @@
         },
         {
           "source": "github_traffic_clones",
-          "status": "success",
+          "status": "partial",
           "httpStatus": null,
-          "reasonCode": null,
+          "reasonCode": "missing_dates",
           "rateLimitRemaining": null,
           "retryAfterSeconds": null
         },
         {
           "source": "github_traffic_views",
-          "status": "success",
+          "status": "partial",
           "httpStatus": null,
-          "reasonCode": null,
+          "reasonCode": "missing_dates",
           "rateLimitRemaining": null,
           "retryAfterSeconds": null
         },
@@ -1209,16 +1209,16 @@
     },
     {
       "source": "github",
-      "metric": "clones",
-      "metricDate": "2026-09-16",
+      "metric": "clones_window_total",
+      "metricDate": "2026-12-15",
       "dimension": null,
       "status": "observed",
-      "value": 1,
+      "value": 209,
       "unit": "clones",
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-09-30T09:41:43.704Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -2206,7 +2206,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -2219,7 +2219,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -2232,7 +2232,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -2245,7 +2245,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -2258,7 +2258,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -2271,7 +2271,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -2284,7 +2284,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -2297,7 +2297,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -2310,7 +2310,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -2323,7 +2323,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -2336,7 +2336,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -2349,7 +2349,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -2362,7 +2362,20 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
+    },
+    {
+      "source": "github",
+      "metric": "clones",
+      "metricDate": "2026-12-14",
+      "dimension": null,
+      "status": "missing",
+      "value": null,
+      "unit": "count",
+      "windowStart": null,
+      "windowEnd": null,
+      "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -3458,16 +3471,16 @@
     },
     {
       "source": "github",
-      "metric": "unique_cloners",
-      "metricDate": "2026-09-16",
+      "metric": "unique_cloners_window_total",
+      "metricDate": "2026-12-15",
       "dimension": null,
       "status": "observed",
-      "value": 1,
+      "value": 58,
       "unit": "clones",
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-09-30T09:41:43.704Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -4455,7 +4468,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -4468,7 +4481,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -4481,7 +4494,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -4494,7 +4507,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -4507,7 +4520,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -4520,7 +4533,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -4533,7 +4546,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -4546,7 +4559,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -4559,7 +4572,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -4572,7 +4585,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -4585,7 +4598,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -4598,7 +4611,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -4611,7 +4624,20 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
+    },
+    {
+      "source": "github",
+      "metric": "unique_cloners",
+      "metricDate": "2026-12-14",
+      "dimension": null,
+      "status": "missing",
+      "value": null,
+      "unit": "count",
+      "windowStart": null,
+      "windowEnd": null,
+      "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/clones?per=day",
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -5707,16 +5733,16 @@
     },
     {
       "source": "github",
-      "metric": "unique_viewers",
-      "metricDate": "2026-09-16",
+      "metric": "unique_viewers_window_total",
+      "metricDate": "2026-12-15",
       "dimension": null,
       "status": "observed",
-      "value": 0,
+      "value": 6,
       "unit": "views",
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-09-30T09:41:43.704Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -6704,7 +6730,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -6717,7 +6743,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -6730,7 +6756,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -6743,7 +6769,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -6756,7 +6782,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -6769,7 +6795,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -6782,7 +6808,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -6795,7 +6821,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -6808,7 +6834,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -6821,7 +6847,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -6834,7 +6860,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -6847,7 +6873,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -6860,7 +6886,20 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
+    },
+    {
+      "source": "github",
+      "metric": "unique_viewers",
+      "metricDate": "2026-12-14",
+      "dimension": null,
+      "status": "missing",
+      "value": null,
+      "unit": "count",
+      "windowStart": null,
+      "windowEnd": null,
+      "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -7956,16 +7995,16 @@
     },
     {
       "source": "github",
-      "metric": "views",
-      "metricDate": "2026-09-16",
+      "metric": "views_window_total",
+      "metricDate": "2026-12-15",
       "dimension": null,
       "status": "observed",
-      "value": 0,
+      "value": 10,
       "unit": "views",
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-09-30T09:41:43.704Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -8953,7 +8992,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -8966,7 +9005,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -8979,7 +9018,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -8992,7 +9031,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -9005,7 +9044,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -9018,7 +9057,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -9031,7 +9070,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -9044,7 +9083,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -9057,7 +9096,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -9070,7 +9109,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -9083,7 +9122,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -9096,7 +9135,7 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "github",
@@ -9109,20 +9148,20 @@
       "windowStart": null,
       "windowEnd": null,
       "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
-      "retrievedAt": "2026-12-14T19:09:57.358Z"
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
-      "source": "npm",
-      "metric": "package_downloads",
-      "metricDate": "2026-09-16",
+      "source": "github",
+      "metric": "views",
+      "metricDate": "2026-12-14",
       "dimension": null,
-      "status": "observed",
-      "value": 37,
-      "unit": "downloads",
+      "status": "missing",
+      "value": null,
+      "unit": "count",
       "windowStart": null,
       "windowEnd": null,
-      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-09-16:2026-09-29/garmin-connect-sdk",
-      "retrievedAt": "2026-09-30T09:41:05.480Z"
+      "sourceUrl": "https://api.github.com/repos/marcel-tuinstra/garmin-connect-sdk/traffic/views?per=day",
+      "retrievedAt": "2026-12-15T23:01:28.274Z"
     },
     {
       "source": "npm",
@@ -10109,8 +10148,8 @@
       "unit": "downloads",
       "windowStart": null,
       "windowEnd": null,
-      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-11-30:2026-12-13/garmin-connect-sdk",
-      "retrievedAt": "2026-12-14T19:09:56.006Z"
+      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-12-01:2026-12-14/garmin-connect-sdk",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
     },
     {
       "source": "npm",
@@ -10122,8 +10161,8 @@
       "unit": "downloads",
       "windowStart": null,
       "windowEnd": null,
-      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-11-30:2026-12-13/garmin-connect-sdk",
-      "retrievedAt": "2026-12-14T19:09:56.006Z"
+      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-12-01:2026-12-14/garmin-connect-sdk",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
     },
     {
       "source": "npm",
@@ -10135,8 +10174,8 @@
       "unit": "downloads",
       "windowStart": null,
       "windowEnd": null,
-      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-11-30:2026-12-13/garmin-connect-sdk",
-      "retrievedAt": "2026-12-14T19:09:56.006Z"
+      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-12-01:2026-12-14/garmin-connect-sdk",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
     },
     {
       "source": "npm",
@@ -10148,8 +10187,8 @@
       "unit": "downloads",
       "windowStart": null,
       "windowEnd": null,
-      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-11-30:2026-12-13/garmin-connect-sdk",
-      "retrievedAt": "2026-12-14T19:09:56.006Z"
+      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-12-01:2026-12-14/garmin-connect-sdk",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
     },
     {
       "source": "npm",
@@ -10161,8 +10200,8 @@
       "unit": "downloads",
       "windowStart": null,
       "windowEnd": null,
-      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-11-30:2026-12-13/garmin-connect-sdk",
-      "retrievedAt": "2026-12-14T19:09:56.006Z"
+      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-12-01:2026-12-14/garmin-connect-sdk",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
     },
     {
       "source": "npm",
@@ -10174,8 +10213,8 @@
       "unit": "downloads",
       "windowStart": null,
       "windowEnd": null,
-      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-11-30:2026-12-13/garmin-connect-sdk",
-      "retrievedAt": "2026-12-14T19:09:56.006Z"
+      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-12-01:2026-12-14/garmin-connect-sdk",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
     },
     {
       "source": "npm",
@@ -10187,8 +10226,8 @@
       "unit": "downloads",
       "windowStart": null,
       "windowEnd": null,
-      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-11-30:2026-12-13/garmin-connect-sdk",
-      "retrievedAt": "2026-12-14T19:09:56.006Z"
+      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-12-01:2026-12-14/garmin-connect-sdk",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
     },
     {
       "source": "npm",
@@ -10200,8 +10239,8 @@
       "unit": "downloads",
       "windowStart": null,
       "windowEnd": null,
-      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-11-30:2026-12-13/garmin-connect-sdk",
-      "retrievedAt": "2026-12-14T19:09:56.006Z"
+      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-12-01:2026-12-14/garmin-connect-sdk",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
     },
     {
       "source": "npm",
@@ -10213,8 +10252,8 @@
       "unit": "downloads",
       "windowStart": null,
       "windowEnd": null,
-      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-11-30:2026-12-13/garmin-connect-sdk",
-      "retrievedAt": "2026-12-14T19:09:56.006Z"
+      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-12-01:2026-12-14/garmin-connect-sdk",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
     },
     {
       "source": "npm",
@@ -10226,8 +10265,8 @@
       "unit": "downloads",
       "windowStart": null,
       "windowEnd": null,
-      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-11-30:2026-12-13/garmin-connect-sdk",
-      "retrievedAt": "2026-12-14T19:09:56.006Z"
+      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-12-01:2026-12-14/garmin-connect-sdk",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
     },
     {
       "source": "npm",
@@ -10239,8 +10278,8 @@
       "unit": "downloads",
       "windowStart": null,
       "windowEnd": null,
-      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-11-30:2026-12-13/garmin-connect-sdk",
-      "retrievedAt": "2026-12-14T19:09:56.006Z"
+      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-12-01:2026-12-14/garmin-connect-sdk",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
     },
     {
       "source": "npm",
@@ -10252,8 +10291,8 @@
       "unit": "downloads",
       "windowStart": null,
       "windowEnd": null,
-      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-11-30:2026-12-13/garmin-connect-sdk",
-      "retrievedAt": "2026-12-14T19:09:56.006Z"
+      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-12-01:2026-12-14/garmin-connect-sdk",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
     },
     {
       "source": "npm",
@@ -10265,8 +10304,21 @@
       "unit": "downloads",
       "windowStart": null,
       "windowEnd": null,
-      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-11-30:2026-12-13/garmin-connect-sdk",
-      "retrievedAt": "2026-12-14T19:09:56.006Z"
+      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-12-01:2026-12-14/garmin-connect-sdk",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
+    },
+    {
+      "source": "npm",
+      "metric": "package_downloads",
+      "metricDate": "2026-12-14",
+      "dimension": null,
+      "status": "observed",
+      "value": 64,
+      "unit": "downloads",
+      "windowStart": null,
+      "windowEnd": null,
+      "sourceUrl": "https://api.npmjs.org/downloads/range/2026-12-01:2026-12-14/garmin-connect-sdk",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
     },
     {
       "source": "npm",
@@ -17846,6 +17898,110 @@
       "windowEnd": null,
       "sourceUrl": "https://api.npmjs.org/versions/garmin-connect-sdk/last-week",
       "retrievedAt": "2026-12-14T19:09:56.006Z"
+    },
+    {
+      "source": "npm",
+      "metric": "version_downloads_last_week",
+      "metricDate": "2026-12-15",
+      "dimension": "1.0.0",
+      "status": "observed",
+      "value": 35,
+      "unit": "downloads",
+      "windowStart": null,
+      "windowEnd": null,
+      "sourceUrl": "https://api.npmjs.org/versions/garmin-connect-sdk/last-week",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
+    },
+    {
+      "source": "npm",
+      "metric": "version_downloads_last_week",
+      "metricDate": "2026-12-15",
+      "dimension": "1.0.0-alpha.1",
+      "status": "observed",
+      "value": 8,
+      "unit": "downloads",
+      "windowStart": null,
+      "windowEnd": null,
+      "sourceUrl": "https://api.npmjs.org/versions/garmin-connect-sdk/last-week",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
+    },
+    {
+      "source": "npm",
+      "metric": "version_downloads_last_week",
+      "metricDate": "2026-12-15",
+      "dimension": "1.0.0-alpha.2",
+      "status": "observed",
+      "value": 5,
+      "unit": "downloads",
+      "windowStart": null,
+      "windowEnd": null,
+      "sourceUrl": "https://api.npmjs.org/versions/garmin-connect-sdk/last-week",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
+    },
+    {
+      "source": "npm",
+      "metric": "version_downloads_last_week",
+      "metricDate": "2026-12-15",
+      "dimension": "1.0.0-alpha.3",
+      "status": "observed",
+      "value": 5,
+      "unit": "downloads",
+      "windowStart": null,
+      "windowEnd": null,
+      "sourceUrl": "https://api.npmjs.org/versions/garmin-connect-sdk/last-week",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
+    },
+    {
+      "source": "npm",
+      "metric": "version_downloads_last_week",
+      "metricDate": "2026-12-15",
+      "dimension": "1.0.0-alpha.4",
+      "status": "observed",
+      "value": 5,
+      "unit": "downloads",
+      "windowStart": null,
+      "windowEnd": null,
+      "sourceUrl": "https://api.npmjs.org/versions/garmin-connect-sdk/last-week",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
+    },
+    {
+      "source": "npm",
+      "metric": "version_downloads_last_week",
+      "metricDate": "2026-12-15",
+      "dimension": "1.1.0",
+      "status": "observed",
+      "value": 10,
+      "unit": "downloads",
+      "windowStart": null,
+      "windowEnd": null,
+      "sourceUrl": "https://api.npmjs.org/versions/garmin-connect-sdk/last-week",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
+    },
+    {
+      "source": "npm",
+      "metric": "version_downloads_last_week",
+      "metricDate": "2026-12-15",
+      "dimension": "1.1.1",
+      "status": "observed",
+      "value": 7,
+      "unit": "downloads",
+      "windowStart": null,
+      "windowEnd": null,
+      "sourceUrl": "https://api.npmjs.org/versions/garmin-connect-sdk/last-week",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
+    },
+    {
+      "source": "npm",
+      "metric": "version_downloads_last_week",
+      "metricDate": "2026-12-15",
+      "dimension": "1.2.0",
+      "status": "observed",
+      "value": 146,
+      "unit": "downloads",
+      "windowStart": null,
+      "windowEnd": null,
+      "sourceUrl": "https://api.npmjs.org/versions/garmin-connect-sdk/last-week",
+      "retrievedAt": "2026-12-15T23:01:26.073Z"
     }
   ],
   "adopters": [
@@ -17858,7 +18014,7 @@
       "visibility": "public",
       "defaultBranch": "main",
       "pushedAt": "2026-11-07T20:45:08.000Z",
-      "observedAt": "2026-12-14T19:10:10.319Z",
+      "observedAt": "2026-12-15T23:01:30.542Z",
       "declaredVersionRange": "^1.2.0",
       "resolvedVersion": null,
       "evidenceTypes": [
@@ -18185,7 +18341,7 @@
         }
       ],
       "firstObservedAt": "2026-09-23T08:33:36.174Z",
-      "lastObservedAt": "2026-12-14T19:10:10.319Z",
+      "lastObservedAt": "2026-12-15T23:01:30.542Z",
       "observationState": "observed",
       "stale": false
     },
@@ -18198,7 +18354,7 @@
       "visibility": "public",
       "defaultBranch": "main",
       "pushedAt": "2026-10-04T22:10:56.000Z",
-      "observedAt": "2026-12-14T19:10:10.319Z",
+      "observedAt": "2026-12-15T23:01:30.542Z",
       "declaredVersionRange": "^1.0.0",
       "resolvedVersion": null,
       "evidenceTypes": [
@@ -18331,7 +18487,7 @@
         }
       ],
       "firstObservedAt": "2026-09-21T07:14:38.383Z",
-      "lastObservedAt": "2026-12-14T19:10:10.319Z",
+      "lastObservedAt": "2026-12-15T23:01:30.542Z",
       "observationState": "observed",
       "stale": false
     },
@@ -18344,7 +18500,7 @@
       "visibility": "public",
       "defaultBranch": "main",
       "pushedAt": "2026-11-02T13:37:41.000Z",
-      "observedAt": "2026-12-14T19:10:10.319Z",
+      "observedAt": "2026-12-15T23:01:30.542Z",
       "declaredVersionRange": "1.0.0",
       "resolvedVersion": "1.0.0",
       "evidenceTypes": [
@@ -18477,7 +18633,7 @@
         }
       ],
       "firstObservedAt": "2026-09-21T07:14:38.383Z",
-      "lastObservedAt": "2026-12-14T19:10:10.319Z",
+      "lastObservedAt": "2026-12-15T23:01:30.542Z",
       "observationState": "observed",
       "stale": false
     },
@@ -18490,7 +18646,7 @@
       "visibility": "public",
       "defaultBranch": "main",
       "pushedAt": "2026-08-28T08:39:17.000Z",
-      "observedAt": "2026-12-14T19:10:10.319Z",
+      "observedAt": "2026-12-15T23:01:30.542Z",
       "declaredVersionRange": "^1.0.0",
       "resolvedVersion": null,
       "evidenceTypes": [
@@ -18534,7 +18690,7 @@
         }
       ],
       "firstObservedAt": "2026-09-21T07:14:38.383Z",
-      "lastObservedAt": "2026-12-14T19:10:10.319Z",
+      "lastObservedAt": "2026-12-15T23:01:30.542Z",
       "observationState": "observed",
       "stale": false
     }
