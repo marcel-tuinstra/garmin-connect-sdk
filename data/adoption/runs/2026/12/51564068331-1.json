@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "metricDate": "2026-12-24",
+  "retrievedAt": "2026-12-24T10:18:39.704Z",
+  "runId": "51564068331-1",
+  "runStatus": "partial",
+  "sourceStatuses": [
+    {
+      "source": "github_public_search",
+      "status": "denied"
+    },
+    {
+      "source": "github_public_search_query_1",
+      "status": "denied",
+      "httpStatus": 401
+    },
+    {
+      "source": "github_public_search_query_2",
+      "status": "denied",
+      "httpStatus": 401
+    },
+    {
+      "source": "github_public_search_query_3",
+      "status": "denied",
+      "httpStatus": 401
+    },
+    {
+      "source": "github_public_search_query_4",
+      "status": "denied",
+      "httpStatus": 401
+    },
+    {
+      "source": "github_public_search_query_5",
+      "status": "denied",
+      "httpStatus": 401
+    },
+    {
+      "source": "github_public_search_query_6",
+      "status": "denied",
+      "httpStatus": 401
+    },
+    {
+      "source": "github_traffic_clones",
+      "status": "denied",
+      "httpStatus": 401
+    },
+    {
+      "source": "github_traffic_views",
+      "status": "denied",
+      "httpStatus": 401
+    },
+    {
+      "source": "npm_downloads",
+      "status": "success"
+    },
+    {
+      "source": "npm_versions",
+      "status": "success"
+    }
+  ],
+  "measurementCount": 26,
+  "adopterObservationCount": 0
+}
