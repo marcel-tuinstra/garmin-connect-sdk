@@ -1,14 +1,14 @@
 # SDK adoption overview
 
-Generated from the `2026-12-30` snapshot at `2026-12-30T10:42:35.179Z`.
+Generated from the `2026-12-31` snapshot at `2026-12-31T10:51:10.062Z`.
 
 External-adoption baseline: `2026-09-21`. External public repository evidence is measured from this date onward.
 
 | Raw npm downloads · 14 days | Raw unique cloners · GitHub window | Raw unique viewers · GitHub window | External public projects with usage evidence |
 | ---: | ---: | ---: | ---: |
-| **1676** | **50** | **7** | **4** |
+| **1582** | **50** | **7** | **4** |
 
-**Coverage:** 14/14 npm days observed (success); 12/56 GitHub daily values observed (views denied, clones denied); public evidence denied. GitHub windows: unique cloners `2026-12-19` (11 days old), unique viewers `2026-12-19` (11 days old).
+**Coverage:** 14/14 npm days observed (success); 8/56 GitHub daily values observed (views denied, clones denied); public evidence denied. GitHub windows: unique cloners `2026-12-19` (12 days old), unique viewers `2026-12-19` (12 days old).
 
 > Active installations are not measured. Raw signals can include CI, caches, repeat downloads and internal activity. npm downloads, repository traffic and external public-code evidence are separate signals and must not be added together as a user count.
 
@@ -18,15 +18,15 @@ Charts are linked to their full-size local SVG. Their exact values and missing-d
 
 ### Daily npm downloads
 
-[![Daily npm downloads for the 14 days before 2026-12-30; missing days are gaps and the latest observation is labeled.](./assets/2026-12-30/npm-downloads.svg)](./assets/2026-12-30/npm-downloads.svg)
+[![Daily npm downloads for the 14 days before 2026-12-31; missing days are gaps and the latest observation is labeled.](./assets/2026-12-31/npm-downloads.svg)](./assets/2026-12-31/npm-downloads.svg)
 
 ### Daily GitHub activity
 
-[![Daily GitHub clones and views for the 14 days before 2026-12-30; clones use a solid line with circles and views use a dashed line with squares.](./assets/2026-12-30/github-traffic.svg)](./assets/2026-12-30/github-traffic.svg)
+[![Daily GitHub clones and views for the 14 days before 2026-12-31; clones use a solid line with circles and views use a dashed line with squares.](./assets/2026-12-31/github-traffic.svg)](./assets/2026-12-31/github-traffic.svg)
 
 ### Downloads by released version
 
-[![Newest npm rolling version-download snapshot; the highest stable version observed is explicitly labeled and chart overflow is grouped as Other versions.](./assets/2026-12-30/version-downloads.svg)](./assets/2026-12-30/version-downloads.svg)
+[![Newest npm rolling version-download snapshot; the highest stable version observed is explicitly labeled and chart overflow is grouped as Other versions.](./assets/2026-12-31/version-downloads.svg)](./assets/2026-12-31/version-downloads.svg)
 
 ## Drill-down
 
@@ -34,11 +34,10 @@ Missing values remain `—`; they are never converted to zero or joined across g
 
 ### Daily npm downloads
 
-Period: `2026-12-16` through `2026-12-29`. Source status: **success**.
+Period: `2026-12-17` through `2026-12-30`. Source status: **success**.
 
 | Date | Downloads | Status |
 | --- | --- | --- |
-| 2026-12-16 | 158 | observed |
 | 2026-12-17 | 171 | observed |
 | 2026-12-18 | 127 | observed |
 | 2026-12-19 | 100 | observed |
@@ -52,6 +51,7 @@ Period: `2026-12-16` through `2026-12-29`. Source status: **success**.
 | 2026-12-27 | 84 | observed |
 | 2026-12-28 | 60 | observed |
 | 2026-12-29 | 152 | observed |
+| 2026-12-30 | 64 | observed |
 
 ### GitHub traffic by day
 
@@ -59,7 +59,6 @@ One row represents one calendar date. Rolling totals are intentionally kept out 
 
 | Date | Views | Unique viewers | Clones | Unique cloners |
 | --- | --- | --- | --- | --- |
-| 2026-12-16 | 1 | 1 | 19 | 10 |
 | 2026-12-17 | 0 | 0 | 18 | 9 |
 | 2026-12-18 | 0 | 0 | 8 | 4 |
 | 2026-12-19 | — | — | — | — |
@@ -73,6 +72,7 @@ One row represents one calendar date. Rolling totals are intentionally kept out 
 | 2026-12-27 | — | — | — | — |
 | 2026-12-28 | — | — | — | — |
 | 2026-12-29 | — | — | — | — |
+| 2026-12-30 | — | — | — | — |
 
 ### Current GitHub rolling window
 
@@ -80,25 +80,25 @@ Each value keeps its own observation date because GitHub's rolling endpoints can
 
 | Metric | Observed | Freshness | Value | Status |
 | --- | --- | --- | --- | --- |
-| Views | 2026-12-19 | 11 days old | 11 | observed |
-| Unique viewers | 2026-12-19 | 11 days old | 7 | observed |
-| Clones | 2026-12-19 | 11 days old | 194 | observed |
-| Unique cloners | 2026-12-19 | 11 days old | 50 | observed |
+| Views | 2026-12-19 | 12 days old | 11 | observed |
+| Unique viewers | 2026-12-19 | 12 days old | 7 | observed |
+| Clones | 2026-12-19 | 12 days old | 194 | observed |
+| Unique cloners | 2026-12-19 | 12 days old | 50 | observed |
 
 ### npm version snapshot
 
-Snapshot date: `2026-12-30` (current snapshot). This is npm's rolling version-level snapshot; it is separate from daily package downloads. Every exact version remains in this table even when the chart groups overflow.
+Snapshot date: `2026-12-31` (current snapshot). This is npm's rolling version-level snapshot; it is separate from daily package downloads. Every exact version remains in this table even when the chart groups overflow.
 
 | Version | Downloads | Status |
 | --- | --- | --- |
-| 1\.0\.0 | 31 | observed |
+| 1\.0\.0 | 36 | observed |
 | 1\.0\.0-alpha\.1 | 2 | observed |
 | 1\.0\.0-alpha\.2 | 2 | observed |
 | 1\.0\.0-alpha\.3 | 3 | observed |
 | 1\.0\.0-alpha\.4 | 3 | observed |
-| 1\.1\.0 | 4 | observed |
+| 1\.1\.0 | 3 | observed |
 | 1\.1\.1 | 11 | observed |
-| 1\.2\.0 | 634 | observed |
+| 1\.2\.0 | 502 | observed |
 
 ### External public repository evidence
 
